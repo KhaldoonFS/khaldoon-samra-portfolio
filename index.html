@@ -5,10 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Khaldoon Samra's portfolio in Information Systems, data analysis, control testing, and technology, with an interest in AI."
+      content="Khaldoon Samra's portfolio in QA and software testing, IT audit, and app development."
     />
     <meta name="theme-color" content="#080d0f" />
-    <title>Khaldoon Samra | Information Systems &amp; Technology</title>
+    <title>Khaldoon Samra | QA, IT Audit &amp; App Development</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -43,17 +43,17 @@
 
         <div class="hero-copy">
           <h1 id="hero-title"><span>Khaldoon</span> <span>Samra</span></h1>
-          <p class="hero-focus">Information Systems | Data Analysis | AI &amp; Technology</p>
+          <p class="hero-focus">QA &amp; Software Testing | IT Audit | App Development</p>
           <p class="hero-summary">
-            Information Systems professional with experience in control testing, evidence evaluation, and data analysis.
-            Interested in AI, practical problem-solving, and understanding how technology can work better.
+            Information Systems graduate and QA tester. I test web and mobile apps, write clear bug reports in Linear and Jira,
+            and build and test iPhone releases of a mobile app in progress. Background in IT audit and data analysis.
           </p>
           <div class="hero-actions" aria-label="Primary actions">
             <a class="action action-teal" href="#work">
               Explore selected work
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </a>
-            <a class="action action-outline" href="assets/Khaldoon_Samra_CV.pdf?v=20260917" download>
+            <a class="action action-outline" href="assets/Khaldoon_Samra_CV.pdf?v=20261209" download>
               Download CV
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
             </a>
@@ -76,12 +76,12 @@
         <div class="work-ledger">
           <header class="ledger-heading reveal">
             <div>
-              <span class="section-code">File register / 03 cases</span>
+              <span class="section-code">File register / 04 cases</span>
               <h2 id="work-title">Selected Work</h2>
             </div>
             <p>
-              Structured practice cases across controls, privacy, and analytics. Every organization, record, metric,
-              and outcome below is fictional.
+              Structured practice cases across QA testing, controls, privacy, and analytics. Every organization, product,
+              record, metric, and outcome below is fictional.
             </p>
           </header>
 
@@ -92,20 +92,66 @@
           </div>
 
           <div class="case-register reveal" role="tablist" aria-label="Case studies">
-            <button type="button" role="tab" aria-selected="true" aria-controls="case-controls" id="tab-controls" data-case="controls">
-              <span>01</span><b>Risk &amp; Controls</b><small>RCM / testing</small>
+            <button type="button" role="tab" aria-selected="true" aria-controls="case-qa" id="tab-qa" data-case="qa">
+              <span>01</span><b>QA &amp; Testing</b><small>Mobile game / bugs</small>
+            </button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="case-controls" id="tab-controls" data-case="controls">
+              <span>02</span><b>Risk &amp; Controls</b><small>RCM / testing</small>
             </button>
             <button type="button" role="tab" aria-selected="false" aria-controls="case-privacy" id="tab-privacy" data-case="privacy">
-              <span>02</span><b>Data Privacy</b><small>Flows / readiness</small>
+              <span>03</span><b>Data Privacy</b><small>Flows / readiness</small>
             </button>
             <button type="button" role="tab" aria-selected="false" aria-controls="case-analytics" id="tab-analytics" data-case="analytics">
-              <span>03</span><b>Financial Analytics</b><small>KPIs / reporting</small>
+              <span>04</span><b>Financial Analytics</b><small>KPIs / reporting</small>
             </button>
           </div>
 
-          <article class="case-file reveal" id="case-controls" role="tabpanel" aria-labelledby="tab-controls" data-panel="controls">
+          <article class="case-file reveal" id="case-qa" role="tabpanel" aria-labelledby="tab-qa" data-panel="qa">
             <div class="case-narrative">
-              <div class="case-id"><span>Case file</span><strong>RCM-01</strong></div>
+              <div class="case-id"><span>Case file</span><strong>QA-01</strong></div>
+              <p class="case-label">Pocket Dash / Fictional mobile game</p>
+              <h3>Mobile Game Release Test</h3>
+              <p class="case-lede">
+                A pre-release test cycle for a hybrid-casual runner game on iOS and Android, covering the flows players touch first.
+              </p>
+              <dl class="evidence-list">
+                <div><dt>Scope</dt><dd>Onboarding, core gameplay, progression, rewarded ads, in-app purchases, and settings.</dd></div>
+                <div><dt>Approach</dt><dd>Functional, regression, and exploratory testing across phones and OS versions, with edge cases such as fast taps, interruptions, and reinstalls.</dd></div>
+                <div><dt>Deliverables</dt><dd>Test plan, regression checklist, and bug reports with steps to reproduce, expected vs actual results, and evidence.</dd></div>
+                <div><dt>Outcome</dt><dd>Release blockers found and verified as fixed before launch, with a regression checklist for future builds.</dd></div>
+              </dl>
+            </div>
+
+            <div class="evidence-canvas" aria-label="Fictional bug register">
+              <header><div><span>Evidence item</span><strong>Bug register</strong></div><b>QA / 01</b></header>
+              <div class="table-scroll">
+                <table>
+                  <caption>Fictional bug register</caption>
+                  <thead><tr><th>ID</th><th>Area</th><th>Issue found</th><th>Device</th><th>Severity</th></tr></thead>
+                  <tbody>
+                    <tr><td>BUG-01</td><td>In-app purchases</td><td>Purchased coins not restored after reinstall</td><td>Android 14</td><td><span class="rating high">High</span></td></tr>
+                    <tr><td>BUG-02</td><td>Onboarding</td><td>Skip button cut off on small screens</td><td>iPhone SE</td><td><span class="rating high">High</span></td></tr>
+                    <tr><td>BUG-03</td><td>Progression</td><td>Level reward granted twice on a fast double tap</td><td>iOS &amp; Android</td><td><span class="rating medium">Medium</span></td></tr>
+                    <tr><td>BUG-04</td><td>Rewarded ads</td><td>Ad audio keeps playing after the ad is closed</td><td>Android 13</td><td><span class="rating low">Low</span></td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="bug-report">
+                <span>Sample report / BUG-01</span>
+                <strong>Purchased coins are not restored after reinstalling the game</strong>
+                <dl>
+                  <div><dt>Steps</dt><dd>1. Buy the 500-coin pack. 2. Uninstall and reinstall the game. 3. Tap Restore purchases.</dd></div>
+                  <div><dt>Expected</dt><dd>The 500 coins are restored to the account.</dd></div>
+                  <div><dt>Actual</dt><dd>The balance stays at 0 and no error is shown.</dd></div>
+                </dl>
+              </div>
+              <footer><span>Source: synthetic test cycle</span><b>Fixes verified</b></footer>
+            </div>
+          </article>
+
+          <article class="case-file reveal" id="case-controls" role="tabpanel" aria-labelledby="tab-controls" data-panel="controls" hidden>
+            <div class="case-narrative">
+              <div class="case-id"><span>Case file</span><strong>RCM-02</strong></div>
               <p class="case-label">Northline Manufacturing / Fictional</p>
               <h3>IT Risk &amp; Control Assessment</h3>
               <p class="case-lede">
@@ -120,7 +166,7 @@
             </div>
 
             <div class="evidence-canvas" aria-label="Fictional risk and control matrix excerpt">
-              <header><div><span>Evidence item</span><strong>Risk &amp; control matrix</strong></div><b>RCM / 01</b></header>
+              <header><div><span>Evidence item</span><strong>Risk &amp; control matrix</strong></div><b>RCM / 02</b></header>
               <div class="table-scroll">
                 <table>
                   <caption>Fictional risk and control matrix</caption>
@@ -139,7 +185,7 @@
 
           <article class="case-file reveal" id="case-privacy" role="tabpanel" aria-labelledby="tab-privacy" data-panel="privacy" hidden>
             <div class="case-narrative">
-              <div class="case-id"><span>Case file</span><strong>PRV-02</strong></div>
+              <div class="case-id"><span>Case file</span><strong>PRV-03</strong></div>
               <p class="case-label">ClearLake Health / Fictional</p>
               <h3>Data Privacy Readiness Review</h3>
               <p class="case-lede">A privacy-focused review of how personal data moves, where it is stored, and who can access it.</p>
@@ -152,7 +198,7 @@
             </div>
 
             <div class="evidence-canvas privacy-canvas" aria-label="Fictional privacy data flow">
-              <header><div><span>Evidence item</span><strong>Personal-data flow</strong></div><b>DFM / 02</b></header>
+              <header><div><span>Evidence item</span><strong>Personal-data flow</strong></div><b>DFM / 03</b></header>
               <div class="flow-map">
                 <div class="flow-stage"><span>01 / Sources</span><b>Patient portal</b><b>Mobile application</b><b>Support center</b></div>
                 <svg viewBox="0 0 44 20" aria-hidden="true"><path d="M2 10h38M34 4l6 6-6 6" /></svg>
@@ -166,7 +212,7 @@
 
           <article class="case-file reveal" id="case-analytics" role="tabpanel" aria-labelledby="tab-analytics" data-panel="analytics" hidden>
             <div class="case-narrative">
-              <div class="case-id"><span>Case file</span><strong>FIN-03</strong></div>
+              <div class="case-id"><span>Case file</span><strong>FIN-04</strong></div>
               <p class="case-label">Summit Retail Group / Fictional</p>
               <h3>Financial Analysis Dashboard</h3>
               <p class="case-lede">A concise management view of revenue, expenses, and operating costs using synthetic records.</p>
@@ -179,7 +225,7 @@
             </div>
 
             <div class="evidence-canvas dashboard-canvas" aria-label="Fictional financial dashboard">
-              <header><div><span>Evidence item</span><strong>Management dashboard</strong></div><b>KPI / 03</b></header>
+              <header><div><span>Evidence item</span><strong>Management dashboard</strong></div><b>KPI / 04</b></header>
               <div class="kpi-register">
                 <div><span>Revenue</span><strong>$4.82M</strong><small>+8.4% YoY</small></div>
                 <div><span>Gross profit</span><strong>$1.76M</strong><small>36.5% margin</small></div>
@@ -201,13 +247,15 @@
           <header class="dark-heading reveal">
             <span class="section-code">Chain of custody / Employment records</span>
             <h2 id="experience-title">Professional Experience</h2>
-            <p>Experience across advisory, audit, financial analysis, IT operations, and web development.</p>
+            <p>Experience across QA testing, app development, IT audit, financial analysis, IT operations, and web development.</p>
           </header>
           <div class="custody-line">
-            <article class="custody-entry reveal"><div class="entry-index">01</div><time>Apr 2026<br />Jul 2026</time><div><h3>Grant Thornton Bahrain</h3><p class="role">IT Advisory &amp; IT Audit Intern</p><p>Supported technology risk and IT audit engagements through risk analysis, evidence evaluation, control testing, RCM development, audit documentation, technical proposals, and client meeting records.</p></div></article>
-            <article class="custody-entry reveal"><div class="entry-index">02</div><time>Feb 2026<br />Mar 2026</time><div><h3>DHDHub</h3><p class="role">Financial Data Analyst</p><p>Built an Excel-based financial and operational cost-tracking system and reporting models for budgeting, cost monitoring, and management decisions.</p></div></article>
-            <article class="custody-entry reveal"><div class="entry-index">03</div><time>Jun 2025<br />Sep 2025</time><div><h3>Cigalah Medical Equipment</h3><p class="role">IT Intern</p><p>Supported IT audit and compliance documentation, infrastructure mapping, and ETL, data-quality and validation activities for internal reporting.</p></div></article>
-            <article class="custody-entry reveal"><div class="entry-index">04</div><time>Jun 2023<br />Sep 2023</time><div><h3>Saudi Telecom Company (stc)</h3><p class="role">Web Development Intern</p><p>Supported a web project through dataset preparation, front-end tasks, and cross-functional collaboration, with introductory exposure to SQL.</p></div></article>
+            <article class="custody-entry reveal"><div class="entry-index">01</div><time>Oct 2026<br />Present</time><div><h3>Oscar</h3><p class="role">IT Lead &amp; App Developer</p><p>Own all IT for a bilingual (English/Arabic) mobile app in development: app, admin panel, backend, and database. Build and test iPhone releases through TestFlight, set up the Apple Developer and Google Play accounts, and prepared the App Store submission.</p></div></article>
+            <article class="custody-entry reveal"><div class="entry-index">02</div><time>Oct 2026<br />Nov 2026</time><div><h3>Spookling</h3><p class="role">QA Tester (Contract)</p><p>Tested an AI-assistant web app across many third-party integrations and its own pages through functional, regression, exploratory, and UI testing. Logged issues in Linear with steps to reproduce, expected and actual results, and evidence, and retested after fixes.</p></div></article>
+            <article class="custody-entry reveal"><div class="entry-index">03</div><time>Apr 2026<br />Jul 2026</time><div><h3>Grant Thornton Bahrain</h3><p class="role">IT Advisory &amp; IT Audit Intern</p><p>Supported technology risk and IT audit engagements through risk analysis, evidence evaluation, control testing, RCM development, audit documentation, technical proposals, and client meeting records.</p></div></article>
+            <article class="custody-entry reveal"><div class="entry-index">04</div><time>Feb 2026<br />Mar 2026</time><div><h3>DHDHub</h3><p class="role">Financial Data Analyst</p><p>Built an Excel-based financial and operational cost-tracking system and reporting models for budgeting, cost monitoring, and management decisions.</p></div></article>
+            <article class="custody-entry reveal"><div class="entry-index">05</div><time>Jun 2025<br />Sep 2025</time><div><h3>Cigalah Medical Equipment</h3><p class="role">IT Intern</p><p>Supported IT audit and compliance documentation, infrastructure mapping, and ETL, data-quality and validation activities for internal reporting.</p></div></article>
+            <article class="custody-entry reveal"><div class="entry-index">06</div><time>Jun 2023<br />Sep 2023</time><div><h3>Saudi Telecom Company (stc)</h3><p class="role">Web Development Intern</p><p>Supported a web project through dataset preparation, front-end tasks, and cross-functional collaboration, with introductory exposure to SQL.</p></div></article>
           </div>
         </div>
       </section>
@@ -231,24 +279,24 @@
         <div class="about-content reveal">
           <div class="about-heading"><span class="section-code">Professional statement / First person</span><h2 id="about-title">About Me</h2></div>
           <div class="about-statement">
-            <p>I am an Information Systems professional with a strong interest in AI, technology, and data analysis.</p>
-            <p>I enjoy understanding how systems work, examining the details, and finding practical ways to improve their quality and reliability.</p>
+            <p>I am an Information Systems graduate who tests and builds apps, and I love games.</p>
+            <p>I enjoy finding what breaks, writing it up clearly, and checking that the fix really works before it reaches players.</p>
           </div>
           <div class="focus-register" aria-label="Professional focus areas">
-            <span><b>01</b>Information Systems</span><span><b>02</b>AI Interests</span><span><b>03</b>Data Analysis</span><span><b>04</b>Control Testing</span><span><b>05</b>Data Quality</span>
+            <span><b>01</b>QA &amp; Testing</span><span><b>02</b>Mobile Apps</span><span><b>03</b>Mobile Games</span><span><b>04</b>IT Audit</span><span><b>05</b>Data Analysis</span>
           </div>
-          <p class="about-detail">My experience spans control testing, evidence reviews, data validation, financial analysis, IT operations, and web development. My project work includes machine-learning preprocessing and model evaluation. I value careful analysis, clear documentation, and a willingness to keep learning.</p>
+          <p class="about-detail">My experience spans QA testing of web and mobile apps, app development and release work, IT audit and control testing, data validation, financial analysis, IT operations, and web development. I am a Saudi national, fluent in English and Arabic.</p>
         </div>
       </section>
 
       <section class="contact-section" id="contact" aria-labelledby="contact-title">
         <aside class="section-spine section-spine-dark" aria-hidden="true"><span>Section</span><strong>06</strong><small>Contact</small></aside>
         <div class="contact-content">
-          <div class="contact-heading"><span class="section-code">Contact channels / Open</span><h2 id="contact-title">Let&rsquo;s connect</h2><p>Open to conversations about information systems, AI, data analysis, and technology opportunities.</p></div>
+          <div class="contact-heading"><span class="section-code">Contact channels / Open</span><h2 id="contact-title">Let&rsquo;s connect</h2><p>Open to QA, software testing, and games industry opportunities, including roles in Riyadh.</p></div>
           <div class="contact-register">
             <a href="mailto:khaldoonf.samra@gmail.com"><span>01 / Email</span><strong>Email Khaldoon</strong><small>Start a conversation</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
             <a href="https://www.linkedin.com/in/khaldoon-samra-04673a386/" target="_blank" rel="noreferrer"><span>02 / Network</span><strong>LinkedIn</strong><small>View professional profile</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
-            <a href="assets/Khaldoon_Samra_CV.pdf?v=20260917" download><span>03 / Document</span><strong>Download CV</strong><small>One-page PDF</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            <a href="assets/Khaldoon_Samra_CV.pdf?v=20261209" download><span>03 / Document</span><strong>Download CV</strong><small>One-page PDF</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
           </div>
         </div>
       </section>

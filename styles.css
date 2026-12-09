@@ -503,7 +503,7 @@ h3 {
 
 .case-register {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   margin-top: 32px;
   border-top: 1px solid var(--ink);
   border-bottom: 1px solid var(--ink);
@@ -1573,4 +1573,48 @@ tbody tr:last-child td {
     opacity: 1;
     transform: none;
   }
+}
+
+.bug-report {
+  display: grid;
+  gap: 8px;
+  padding: 18px 22px;
+  border-top: 1px solid var(--line);
+}
+
+.bug-report > span {
+  color: var(--teal-dark);
+  font-family: var(--mono);
+  font-size: 9px;
+  text-transform: uppercase;
+}
+
+.bug-report strong {
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+.bug-report dl {
+  display: grid;
+  gap: 6px;
+  margin: 4px 0 0;
+}
+
+.bug-report dl div {
+  display: grid;
+  grid-template-columns: 76px 1fr;
+  gap: 12px;
+}
+
+.bug-report dt {
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 10px;
+  text-transform: uppercase;
+}
+
+.bug-report dd {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
 }
