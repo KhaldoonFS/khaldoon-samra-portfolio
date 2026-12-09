@@ -3,306 +3,245 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Khaldoon Samra's portfolio in QA and software testing, IT audit, and app development."
-    />
-    <meta name="theme-color" content="#080d0f" />
-    <title>Khaldoon Samra | QA, IT Audit &amp; App Development</title>
+    <meta name="description" content="Khaldoon Samra: QA and software testing, IT audit, and app development. Tests web and mobile apps and writes clear, reproducible bug reports." />
+    <meta name="theme-color" content="#f2ebdc" />
+    <title>Khaldoon Samra | QA &amp; Software Testing</title>
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/big-shoulders-display-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <header class="site-header" data-header>
-      <a class="brand" href="#top" aria-label="Khaldoon Samra, home">
-        <span>KS</span>
-      </a>
-      <nav class="site-nav" aria-label="Primary navigation" data-nav>
+    <header class="bar">
+      <a class="mark" href="#top" aria-label="Khaldoon Samra, home">KS<span>/QA</span></a>
+      <nav class="nav" aria-label="Primary" data-nav>
         <a href="#work">Work</a>
-        <a href="#experience">Experience</a>
-        <a href="#credentials">Credentials</a>
-        <a href="#about">About</a>
+        <a href="#method">Method</a>
+        <a href="#record">Record</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
-      </button>
+      <a class="bar-cv" href="assets/Khaldoon_Samra_CV.pdf?v=20261209" download>CV&nbsp;&darr;</a>
+      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" data-burger><span></span><span></span></button>
     </header>
 
-    <main id="main-content">
-      <section class="hero" id="top" aria-labelledby="hero-title">
-        <aside class="hero-rail" aria-label="Portfolio index">
-          <span class="rail-file">KS / 2026</span>
-          <a class="rail-link is-active" href="#top"><b>01</b><span>Profile</span></a>
-          <a class="rail-link" href="#work"><b>02</b><span>Work</span></a>
-          <a class="rail-link" href="#experience"><b>03</b><span>Experience</span></a>
-          <a class="rail-link" href="#credentials"><b>04</b><span>Credentials</span></a>
-          <a class="rail-link" href="#contact"><b>05</b><span>Contact</span></a>
-        </aside>
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="hero-meta">
+          <span>Field manual</span>
+          <span>Edition 2026.12</span>
+          <span>Bahrain &rarr; Riyadh</span>
+        </div>
 
-        <div class="hero-copy">
-          <h1 id="hero-title"><span>Khaldoon</span> <span>Samra</span></h1>
-          <p class="hero-focus">QA &amp; Software Testing | IT Audit | App Development</p>
-          <p class="hero-summary">
-            Information Systems graduate and QA tester. I test web and mobile apps, write clear bug reports in Linear and Jira,
-            and build and test iPhone releases of a mobile app in progress. Background in IT audit and data analysis.
+        <h1 class="hero-name">
+          <span class="line">Khaldoon</span>
+          <span class="line line-2">Samra<i class="cursor" aria-hidden="true"></i></span>
+        </h1>
+
+        <div class="hero-foot">
+          <p class="hero-role">QA &amp; Software Testing <b>/</b> IT Audit <b>/</b> App Development</p>
+          <p class="hero-lede">
+            I test web and mobile apps, find what breaks, write it up so anyone can reproduce it, and check the fix
+            before it reaches users.
           </p>
-          <div class="hero-actions" aria-label="Primary actions">
-            <a class="action action-teal" href="#work">
-              Explore selected work
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
-            </a>
-            <a class="action action-outline" href="assets/Khaldoon_Samra_CV.pdf?v=20261209" download>
-              Download CV
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14" /></svg>
-            </a>
+          <div class="hero-cta">
+            <a class="btn btn-ink" href="#work">See the work</a>
+            <a class="btn btn-line" href="assets/Khaldoon_Samra_CV.pdf?v=20261209" download>Download CV</a>
           </div>
         </div>
 
-        <a class="hero-next" href="#work">
-          <span>Open case file</span>
-          <b>02</b>
-        </a>
-      </section>
-
-      <section class="work-section" id="work" aria-labelledby="work-title">
-        <aside class="section-spine" aria-hidden="true">
-          <span>Section</span>
-          <strong>02</strong>
-          <small>Selected work</small>
+        <aside class="card" aria-label="Profile card">
+          <div class="card-top"><span>Player 1</span><span class="led" aria-hidden="true"></span></div>
+          <dl>
+            <div><dt>Class</dt><dd>QA Tester</dd></div>
+            <div><dt>Also</dt><dd>App developer, IT auditor</dd></div>
+            <div><dt>Base</dt><dd>Bahrain, open to Riyadh</dd></div>
+            <div><dt>Speaks</dt><dd>English, Arabic</dd></div>
+            <div><dt>Gear</dt><dd>Linear, Jira, TestFlight, GitHub</dd></div>
+          </dl>
+          <div class="card-foot">Saudi national</div>
         </aside>
+      </section>
 
-        <div class="work-ledger">
-          <header class="ledger-heading reveal">
-            <div>
-              <span class="section-code">File register / 04 cases</span>
-              <h2 id="work-title">Selected Work</h2>
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker-track">
+          <span>Functional</span><span>Regression</span><span>Exploratory</span><span>UI &amp; usability</span><span>Release testing</span><span>Bug reporting</span><span>Fix verification</span><span>Control testing</span>
+          <span>Functional</span><span>Regression</span><span>Exploratory</span><span>UI &amp; usability</span><span>Release testing</span><span>Bug reporting</span><span>Fix verification</span><span>Control testing</span>
+        </div>
+      </div>
+
+      <!-- WORK -->
+      <section class="section" id="work" aria-labelledby="work-h">
+        <header class="sec-head">
+          <span class="page">P.01</span>
+          <h2 id="work-h">Selected work</h2>
+          <p>What I have worked on, described in general terms. Client and product details are kept private.</p>
+        </header>
+
+        <div class="slots">
+          <article class="slot slot-orange">
+            <div class="slot-no">01</div>
+            <div class="slot-body">
+              <p class="slot-tag">Mobile app <span>/ in progress</span></p>
+              <h3>Building and testing a bilingual mobile app</h3>
+              <p class="slot-where">IT Lead &amp; App Developer, Oscar</p>
+              <ul>
+                <li>Own all IT for an English/Arabic consumer app: the app, admin panel, backend and database.</li>
+                <li>Build iPhone releases and test each one on a real device through TestFlight: bugs, layout, performance, dark mode.</li>
+                <li>Set up the Apple Developer and Google Play accounts and prepared the App Store submission.</li>
+                <li>Designed admin roles, permissions and approval rules.</li>
+              </ul>
             </div>
-            <p>
-              Structured practice cases across QA testing, controls, privacy, and analytics. Every organization, product,
-              record, metric, and outcome below is fictional.
-            </p>
-          </header>
-
-          <div class="fiction-notice reveal">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 20h19L12 3Z" /><path d="M12 9v5M12 17h.01" /></svg>
-            <p><strong>Demonstration files only.</strong> No employer, client, or confidential information is shown.</p>
-            <span>Verified synthetic</span>
-          </div>
-
-          <div class="case-register reveal" role="tablist" aria-label="Case studies">
-            <button type="button" role="tab" aria-selected="true" aria-controls="case-qa" id="tab-qa" data-case="qa">
-              <span>01</span><b>QA &amp; Testing</b><small>Mobile game / bugs</small>
-            </button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="case-controls" id="tab-controls" data-case="controls">
-              <span>02</span><b>Risk &amp; Controls</b><small>RCM / testing</small>
-            </button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="case-privacy" id="tab-privacy" data-case="privacy">
-              <span>03</span><b>Data Privacy</b><small>Flows / readiness</small>
-            </button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="case-analytics" id="tab-analytics" data-case="analytics">
-              <span>04</span><b>Financial Analytics</b><small>KPIs / reporting</small>
-            </button>
-          </div>
-
-          <article class="case-file reveal" id="case-qa" role="tabpanel" aria-labelledby="tab-qa" data-panel="qa">
-            <div class="case-narrative">
-              <div class="case-id"><span>Case file</span><strong>QA-01</strong></div>
-              <p class="case-label">Pocket Dash / Fictional mobile game</p>
-              <h3>Mobile Game Release Test</h3>
-              <p class="case-lede">
-                A pre-release test cycle for a hybrid-casual runner game on iOS and Android, covering the flows players touch first.
-              </p>
-              <dl class="evidence-list">
-                <div><dt>Scope</dt><dd>Onboarding, core gameplay, progression, rewarded ads, in-app purchases, and settings.</dd></div>
-                <div><dt>Approach</dt><dd>Functional, regression, and exploratory testing across phones and OS versions, with edge cases such as fast taps, interruptions, and reinstalls.</dd></div>
-                <div><dt>Deliverables</dt><dd>Test plan, regression checklist, and bug reports with steps to reproduce, expected vs actual results, and evidence.</dd></div>
-                <div><dt>Outcome</dt><dd>Release blockers found and verified as fixed before launch, with a regression checklist for future builds.</dd></div>
-              </dl>
-            </div>
-
-            <div class="evidence-canvas" aria-label="Fictional bug register">
-              <header><div><span>Evidence item</span><strong>Bug register</strong></div><b>QA / 01</b></header>
-              <div class="table-scroll">
-                <table>
-                  <caption>Fictional bug register</caption>
-                  <thead><tr><th>ID</th><th>Area</th><th>Issue found</th><th>Device</th><th>Severity</th></tr></thead>
-                  <tbody>
-                    <tr><td>BUG-01</td><td>In-app purchases</td><td>Purchased coins not restored after reinstall</td><td>Android 14</td><td><span class="rating high">High</span></td></tr>
-                    <tr><td>BUG-02</td><td>Onboarding</td><td>Skip button cut off on small screens</td><td>iPhone SE</td><td><span class="rating high">High</span></td></tr>
-                    <tr><td>BUG-03</td><td>Progression</td><td>Level reward granted twice on a fast double tap</td><td>iOS &amp; Android</td><td><span class="rating medium">Medium</span></td></tr>
-                    <tr><td>BUG-04</td><td>Rewarded ads</td><td>Ad audio keeps playing after the ad is closed</td><td>Android 13</td><td><span class="rating low">Low</span></td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <div class="bug-report">
-                <span>Sample report / BUG-01</span>
-                <strong>Purchased coins are not restored after reinstalling the game</strong>
-                <dl>
-                  <div><dt>Steps</dt><dd>1. Buy the 500-coin pack. 2. Uninstall and reinstall the game. 3. Tap Restore purchases.</dd></div>
-                  <div><dt>Expected</dt><dd>The 500 coins are restored to the account.</dd></div>
-                  <div><dt>Actual</dt><dd>The balance stays at 0 and no error is shown.</dd></div>
-                </dl>
-              </div>
-              <footer><span>Source: synthetic test cycle</span><b>Fixes verified</b></footer>
-            </div>
+            <p class="slot-kit">iOS &middot; TestFlight &middot; App Store &middot; Google Play &middot; GitHub</p>
           </article>
 
-          <article class="case-file reveal" id="case-controls" role="tabpanel" aria-labelledby="tab-controls" data-panel="controls" hidden>
-            <div class="case-narrative">
-              <div class="case-id"><span>Case file</span><strong>RCM-02</strong></div>
-              <p class="case-label">Northline Manufacturing / Fictional</p>
-              <h3>IT Risk &amp; Control Assessment</h3>
-              <p class="case-lede">
-                A structured assessment of access, change, backup, vendor, and security-awareness controls for a growing manufacturer.
-              </p>
-              <dl class="evidence-list">
-                <div><dt>Context</dt><dd>System growth created inconsistent control ownership and documentation.</dd></div>
-                <div><dt>Approach</dt><dd>Mapped risks to controls, defined evidence, and designed practical test procedures.</dd></div>
-                <div><dt>Deliverables</dt><dd>RCM excerpt, evidence request list, findings summary, and remediation roadmap.</dd></div>
-                <div><dt>Outcome</dt><dd>A clear risk-ranked plan to strengthen control ownership and oversight.</dd></div>
-              </dl>
+          <article class="slot slot-blue">
+            <div class="slot-no">02</div>
+            <div class="slot-body">
+              <p class="slot-tag">QA testing <span>/ web app</span></p>
+              <h3>End-to-end testing of an AI assistant app</h3>
+              <p class="slot-where">QA Tester (Contract), Spookling</p>
+              <ul>
+                <li>Tested an AI-assistant web app across many third-party integrations and the app's own pages.</li>
+                <li>Ran functional, regression, exploratory and UI tests from test plans agreed before each run.</li>
+                <li>Logged issues in Linear with steps to reproduce, expected vs actual results and evidence; retested after fixes.</li>
+                <li>Delivered a final report of findings and a UI walkthrough.</li>
+              </ul>
             </div>
-
-            <div class="evidence-canvas" aria-label="Fictional risk and control matrix excerpt">
-              <header><div><span>Evidence item</span><strong>Risk &amp; control matrix</strong></div><b>RCM / 02</b></header>
-              <div class="table-scroll">
-                <table>
-                  <caption>Fictional risk and control matrix</caption>
-                  <thead><tr><th>ID</th><th>Risk statement</th><th>Key control</th><th>Test procedure</th><th>Rating</th></tr></thead>
-                  <tbody>
-                    <tr><td>R-01</td><td>Unauthorized ERP access</td><td>Quarterly access review</td><td>Inspect user listing and approvals</td><td><span class="rating high">High</span></td></tr>
-                    <tr><td>R-02</td><td>Unapproved production changes</td><td>Change approval workflow</td><td>Trace sampled changes to approval</td><td><span class="rating medium">Medium</span></td></tr>
-                    <tr><td>R-03</td><td>Backup failure or data loss</td><td>Daily backup monitoring</td><td>Review logs and restore tests</td><td><span class="rating medium">Medium</span></td></tr>
-                    <tr><td>R-04</td><td>Third-party disruption</td><td>Annual vendor risk review</td><td>Inspect assessment and actions</td><td><span class="rating low">Low</span></td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <footer><span>Source: synthetic engagement file</span><b>Evidence retained</b></footer>
-            </div>
+            <p class="slot-kit">Linear &middot; Test plans &middot; Regression &middot; Exploratory</p>
           </article>
 
-          <article class="case-file reveal" id="case-privacy" role="tabpanel" aria-labelledby="tab-privacy" data-panel="privacy" hidden>
-            <div class="case-narrative">
-              <div class="case-id"><span>Case file</span><strong>PRV-03</strong></div>
-              <p class="case-label">ClearLake Health / Fictional</p>
-              <h3>Data Privacy Readiness Review</h3>
-              <p class="case-lede">A privacy-focused review of how personal data moves, where it is stored, and who can access it.</p>
-              <dl class="evidence-list">
-                <div><dt>Context</dt><dd>Regional expansion required clearer data ownership, retention, and consent practices.</dd></div>
-                <div><dt>Approach</dt><dd>Mapped data flows, reviewed access responsibilities, and assessed privacy-control gaps.</dd></div>
-                <div><dt>Deliverables</dt><dd>Data-flow map, privacy risk register, control recommendations, and action plan.</dd></div>
-                <div><dt>Outcome</dt><dd>A practical roadmap for consent, retention, access, and third-party oversight.</dd></div>
-              </dl>
+          <article class="slot slot-ink">
+            <div class="slot-no">03</div>
+            <div class="slot-body">
+              <p class="slot-tag">IT audit <span>/ advisory</span></p>
+              <h3>Testing controls and evaluating evidence</h3>
+              <p class="slot-where">IT Advisory &amp; IT Audit Intern, Grant Thornton Bahrain</p>
+              <ul>
+                <li>Tested controls over application access, user privileges, passwords, encryption and data privacy.</li>
+                <li>Built Risk and Control Matrices and checked evidence against requirements.</li>
+                <li>Prepared technical proposals and documented client meetings.</li>
+              </ul>
             </div>
-
-            <div class="evidence-canvas privacy-canvas" aria-label="Fictional privacy data flow">
-              <header><div><span>Evidence item</span><strong>Personal-data flow</strong></div><b>DFM / 03</b></header>
-              <div class="flow-map">
-                <div class="flow-stage"><span>01 / Sources</span><b>Patient portal</b><b>Mobile application</b><b>Support center</b></div>
-                <svg viewBox="0 0 44 20" aria-hidden="true"><path d="M2 10h38M34 4l6 6-6 6" /></svg>
-                <div class="flow-stage core"><span>02 / Platform</span><b>Intake &amp; validation</b><b>Processing &amp; storage</b><b>Analytics &amp; reporting</b><small>Consent / RBAC / retention / logs</small></div>
-                <svg viewBox="0 0 44 20" aria-hidden="true"><path d="M2 10h38M34 4l6 6-6 6" /></svg>
-                <div class="flow-stage"><span>03 / Recipients</span><b>Care teams</b><b>Operations</b><b>Regulatory reports</b></div>
-              </div>
-              <footer><span>Source: synthetic data inventory</span><b>Flow reviewed</b></footer>
-            </div>
+            <p class="slot-kit">RCMs &middot; Control testing &middot; Audit documentation</p>
           </article>
 
-          <article class="case-file reveal" id="case-analytics" role="tabpanel" aria-labelledby="tab-analytics" data-panel="analytics" hidden>
-            <div class="case-narrative">
-              <div class="case-id"><span>Case file</span><strong>FIN-04</strong></div>
-              <p class="case-label">Summit Retail Group / Fictional</p>
-              <h3>Financial Analysis Dashboard</h3>
-              <p class="case-lede">A concise management view of revenue, expenses, and operating costs using synthetic records.</p>
-              <dl class="evidence-list">
-                <div><dt>Context</dt><dd>Leadership lacked a consistent view of performance and cost trends.</dd></div>
-                <div><dt>Approach</dt><dd>Defined management KPIs, structured source data, and designed validation checks.</dd></div>
-                <div><dt>Deliverables</dt><dd>Dashboard, KPI definitions, validation checks, and monthly reporting workflow.</dd></div>
-                <div><dt>Outcome</dt><dd>A consistent view for budgeting, cost monitoring, and management discussion.</dd></div>
-              </dl>
+          <article class="slot slot-paper">
+            <div class="slot-no">04</div>
+            <div class="slot-body">
+              <p class="slot-tag">Data <span>/ reporting</span></p>
+              <h3>Dashboards, tracking and data validation</h3>
+              <p class="slot-where">DHDHub, Cigalah Medical Equipment, academic projects</p>
+              <ul>
+                <li>Built an Excel cost-tracking system and automated dashboards for management reporting.</li>
+                <li>Ran data-quality and validation checks for internal reporting.</li>
+                <li>Designed a sales data warehouse with ETL and Power BI dashboards.</li>
+              </ul>
             </div>
-
-            <div class="evidence-canvas dashboard-canvas" aria-label="Fictional financial dashboard">
-              <header><div><span>Evidence item</span><strong>Management dashboard</strong></div><b>KPI / 04</b></header>
-              <div class="kpi-register">
-                <div><span>Revenue</span><strong>$4.82M</strong><small>+8.4% YoY</small></div>
-                <div><span>Gross profit</span><strong>$1.76M</strong><small>36.5% margin</small></div>
-                <div><span>Operating cost</span><strong>$1.21M</strong><small>-2.1% vs plan</small></div>
-              </div>
-              <div class="chart-register">
-                <div class="bars" aria-label="Monthly revenue chart"><i style="--h:42%"></i><i style="--h:55%"></i><i style="--h:48%"></i><i style="--h:68%"></i><i style="--h:61%"></i><i style="--h:76%"></i><i style="--h:82%"></i><i style="--h:74%"></i><i style="--h:92%"></i><i style="--h:88%"></i><i style="--h:97%"></i><i style="--h:100%"></i></div>
-                <div class="costs"><span>Cost by function</span><p><b>Operations</b><i style="--w:42%"></i><strong>42%</strong></p><p><b>Technology</b><i style="--w:28%"></i><strong>28%</strong></p><p><b>Sales</b><i style="--w:18%"></i><strong>18%</strong></p></div>
-              </div>
-              <footer><span>Source: synthetic finance records</span><b>Model reconciled</b></footer>
-            </div>
+            <p class="slot-kit">Excel &middot; Power BI &middot; SQL &middot; ETL</p>
           </article>
         </div>
       </section>
 
-      <section class="experience-section" id="experience" aria-labelledby="experience-title">
-        <aside class="section-spine section-spine-dark" aria-hidden="true"><span>Section</span><strong>03</strong><small>Experience</small></aside>
-        <div class="experience-content">
-          <header class="dark-heading reveal">
-            <span class="section-code">Chain of custody / Employment records</span>
-            <h2 id="experience-title">Professional Experience</h2>
-            <p>Experience across QA testing, app development, IT audit, financial analysis, IT operations, and web development.</p>
-          </header>
-          <div class="custody-line">
-            <article class="custody-entry reveal"><div class="entry-index">01</div><time>Oct 2026<br />Present</time><div><h3>Oscar</h3><p class="role">IT Lead &amp; App Developer</p><p>Own all IT for a bilingual (English/Arabic) mobile app in development: app, admin panel, backend, and database. Build and test iPhone releases through TestFlight, set up the Apple Developer and Google Play accounts, and prepared the App Store submission.</p></div></article>
-            <article class="custody-entry reveal"><div class="entry-index">02</div><time>Oct 2026<br />Nov 2026</time><div><h3>Spookling</h3><p class="role">QA Tester (Contract)</p><p>Tested an AI-assistant web app across many third-party integrations and its own pages through functional, regression, exploratory, and UI testing. Logged issues in Linear with steps to reproduce, expected and actual results, and evidence, and retested after fixes.</p></div></article>
-            <article class="custody-entry reveal"><div class="entry-index">03</div><time>Apr 2026<br />Jul 2026</time><div><h3>Grant Thornton Bahrain</h3><p class="role">IT Advisory &amp; IT Audit Intern</p><p>Supported technology risk and IT audit engagements through risk analysis, evidence evaluation, control testing, RCM development, audit documentation, technical proposals, and client meeting records.</p></div></article>
-            <article class="custody-entry reveal"><div class="entry-index">04</div><time>Feb 2026<br />Mar 2026</time><div><h3>DHDHub</h3><p class="role">Financial Data Analyst</p><p>Built an Excel-based financial and operational cost-tracking system and reporting models for budgeting, cost monitoring, and management decisions.</p></div></article>
-            <article class="custody-entry reveal"><div class="entry-index">05</div><time>Jun 2025<br />Sep 2025</time><div><h3>Cigalah Medical Equipment</h3><p class="role">IT Intern</p><p>Supported IT audit and compliance documentation, infrastructure mapping, and ETL, data-quality and validation activities for internal reporting.</p></div></article>
-            <article class="custody-entry reveal"><div class="entry-index">06</div><time>Jun 2023<br />Sep 2023</time><div><h3>Saudi Telecom Company (stc)</h3><p class="role">Web Development Intern</p><p>Supported a web project through dataset preparation, front-end tasks, and cross-functional collaboration, with introductory exposure to SQL.</p></div></article>
+      <!-- METHOD -->
+      <section class="section section-dark" id="method" aria-labelledby="method-h">
+        <header class="sec-head">
+          <span class="page">P.02</span>
+          <h2 id="method-h">How I test</h2>
+          <p>The same loop on every build, from a first prototype to a release.</p>
+        </header>
+
+        <ol class="loop">
+          <li><b>01</b><h3>Plan</h3><p>Agree the scope and write the test plan before touching the build.</p></li>
+          <li><b>02</b><h3>Explore</h3><p>Run the main flows, then push the edges: fast taps, interruptions, odd inputs, small screens.</p></li>
+          <li><b>03</b><h3>Report</h3><p>One issue per ticket, checked for duplicates, with evidence attached.</p></li>
+          <li><b>04</b><h3>Verify</h3><p>Retest the fix on the same steps and the same device.</p></li>
+          <li><b>05</b><h3>Regress</h3><p>Re-run the checklist so the fix did not break something else.</p></li>
+        </ol>
+
+        <div class="anatomy">
+          <div class="anatomy-copy">
+            <span class="kicker">Anatomy of a bug report</span>
+            <h3>Short enough to read, exact enough to reproduce.</h3>
+            <p>Every ticket I file follows the same shape, so a developer can open it and start fixing without asking me a question.</p>
+          </div>
+          <div class="ticket" aria-label="Bug report template">
+            <div class="ticket-row ticket-title"><span>Title</span><p>What broke, where, in one line</p></div>
+            <div class="ticket-row"><span>Summary</span><p>One or two plain sentences</p></div>
+            <div class="ticket-row"><span>Environment</span><p>Build, device, OS version</p></div>
+            <div class="ticket-row"><span>Steps</span><p>1. &hellip; 2. &hellip; 3. &hellip;</p></div>
+            <div class="ticket-row ticket-split">
+              <div><span>Expected</span><p>What should happen</p></div>
+              <div><span>Actual</span><p>What happened</p></div>
+            </div>
+            <div class="ticket-row"><span>Evidence</span><p>Screenshot or recording</p></div>
+            <div class="ticket-stamp">Label + priority</div>
           </div>
         </div>
       </section>
 
-      <section class="credentials-section" id="credentials" aria-labelledby="credentials-title">
-        <aside class="section-spine" aria-hidden="true"><span>Section</span><strong>04</strong><small>Credentials</small></aside>
-        <div class="credentials-content">
-          <header class="ledger-heading reveal"><div><span class="section-code">Learning register / 05 records</span><h2 id="credentials-title">Credentials &amp;<br />Continuous Learning</h2></div><p>Focused learning across architecture, business intelligence, data foundations, governance, and information systems audit.</p></header>
-          <div class="credential-register reveal">
-            <a href="https://coursera.org/verify/FPZI72CCZTZ6" target="_blank" rel="noreferrer"><span>CRD-01</span><strong>TOGAF 10 Foundation</strong><small>EDUCBA / 2025</small><b>Verified</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
-            <a href="https://coursera.org/verify/N5M8PK4MLKHV" target="_blank" rel="noreferrer"><span>CRD-02</span><strong>Business Intelligence Essentials</strong><small>IBM / 2025</small><b>Verified</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
-            <a href="https://coursera.org/verify/KQTBFGK5GP5Y" target="_blank" rel="noreferrer"><span>CRD-03</span><strong>Data Warehousing and Business Intelligence</strong><small>UC Irvine / 2025</small><b>Verified</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
-            <a href="https://coursera.org/verify/1S61GG6XGPAY" target="_blank" rel="noreferrer"><span>CRD-04</span><strong>Governance and Management of IT</strong><small>Packt / 2025</small><b>Verified</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
-            <a href="https://coursera.org/verify/0MJF50BVTYWN" target="_blank" rel="noreferrer"><span>CRD-05</span><strong>Information Systems Auditing and Governance</strong><small>Packt / 2025</small><b>Verified</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+      <!-- RECORD -->
+      <section class="section" id="record" aria-labelledby="record-h">
+        <header class="sec-head">
+          <span class="page">P.03</span>
+          <h2 id="record-h">Record</h2>
+          <p>Roles, education and certificates.</p>
+        </header>
+
+        <div class="record">
+          <ol class="timeline">
+            <li><time>Oct 2026 &ndash; Now</time><div><h3>IT Lead &amp; App Developer</h3><p>Oscar &middot; Bahrain</p></div></li>
+            <li><time>Oct &ndash; Nov 2026</time><div><h3>QA Tester (Contract)</h3><p>Spookling</p></div></li>
+            <li><time>Apr &ndash; Jul 2026</time><div><h3>IT Advisory &amp; IT Audit Intern</h3><p>Grant Thornton Bahrain</p></div></li>
+            <li><time>Feb &ndash; Mar 2026</time><div><h3>Financial Data Analyst</h3><p>DHDHub &middot; Bahrain</p></div></li>
+            <li><time>Jun &ndash; Sep 2025</time><div><h3>IT Intern</h3><p>Cigalah Medical Equipment &middot; Bahrain</p></div></li>
+            <li><time>Jun &ndash; Sep 2023</time><div><h3>Web Development Intern</h3><p>Saudi Telecom Company (stc) &middot; Bahrain</p></div></li>
+          </ol>
+
+          <div class="side">
+            <div class="box">
+              <span class="kicker">Education</span>
+              <h3>B.Sc. Information Systems</h3>
+              <p>University of Bahrain &middot; 2025</p>
+            </div>
+            <div class="box">
+              <span class="kicker">Certificates</span>
+              <ul class="certs">
+                <li><a href="https://coursera.org/verify/0MJF50BVTYWN" target="_blank" rel="noreferrer">Information Systems Auditing and Governance <small>Packt</small></a></li>
+                <li><a href="https://coursera.org/verify/1S61GG6XGPAY" target="_blank" rel="noreferrer">Governance and Management of IT <small>Packt</small></a></li>
+                <li><a href="https://coursera.org/verify/FPZI72CCZTZ6" target="_blank" rel="noreferrer">TOGAF 10 Foundation <small>EDUCBA</small></a></li>
+                <li><a href="https://coursera.org/verify/N5M8PK4MLKHV" target="_blank" rel="noreferrer">Business Intelligence Essentials <small>IBM</small></a></li>
+                <li><a href="https://coursera.org/verify/KQTBFGK5GP5Y" target="_blank" rel="noreferrer">Data Warehousing and Business Intelligence <small>UC Irvine</small></a></li>
+              </ul>
+            </div>
+            <div class="box">
+              <span class="kicker">Toolkit</span>
+              <p class="chips"><span>Linear</span><span>Jira</span><span>TestFlight</span><span>GitHub</span><span>VS Code</span><span>SQL</span><span>Excel</span><span>Power BI</span><span>Visio</span></p>
+            </div>
           </div>
         </div>
       </section>
 
-      <section class="about-section" id="about" aria-labelledby="about-title">
-        <aside class="section-spine" aria-hidden="true"><span>Section</span><strong>05</strong><small>Statement</small></aside>
-        <div class="about-content reveal">
-          <div class="about-heading"><span class="section-code">Professional statement / First person</span><h2 id="about-title">About Me</h2></div>
-          <div class="about-statement">
-            <p>I am an Information Systems graduate who tests and builds apps, and I love games.</p>
-            <p>I enjoy finding what breaks, writing it up clearly, and checking that the fix really works before it reaches players.</p>
-          </div>
-          <div class="focus-register" aria-label="Professional focus areas">
-            <span><b>01</b>QA &amp; Testing</span><span><b>02</b>Mobile Apps</span><span><b>03</b>Mobile Games</span><span><b>04</b>IT Audit</span><span><b>05</b>Data Analysis</span>
-          </div>
-          <p class="about-detail">My experience spans QA testing of web and mobile apps, app development and release work, IT audit and control testing, data validation, financial analysis, IT operations, and web development. I am a Saudi national, fluent in English and Arabic.</p>
-        </div>
-      </section>
-
-      <section class="contact-section" id="contact" aria-labelledby="contact-title">
-        <aside class="section-spine section-spine-dark" aria-hidden="true"><span>Section</span><strong>06</strong><small>Contact</small></aside>
-        <div class="contact-content">
-          <div class="contact-heading"><span class="section-code">Contact channels / Open</span><h2 id="contact-title">Let&rsquo;s connect</h2><p>Open to QA, software testing, and games industry opportunities, including roles in Riyadh.</p></div>
-          <div class="contact-register">
-            <a href="mailto:khaldoonf.samra@gmail.com"><span>01 / Email</span><strong>Email Khaldoon</strong><small>Start a conversation</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
-            <a href="https://www.linkedin.com/in/khaldoon-samra-04673a386/" target="_blank" rel="noreferrer"><span>02 / Network</span><strong>LinkedIn</strong><small>View professional profile</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
-            <a href="assets/Khaldoon_Samra_CV.pdf?v=20261209" download><span>03 / Document</span><strong>Download CV</strong><small>One-page PDF</small><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
-          </div>
+      <!-- CONTACT -->
+      <section class="contact" id="contact" aria-labelledby="contact-h">
+        <span class="page">P.04</span>
+        <h2 id="contact-h">Press start.</h2>
+        <p>Open to QA, software testing and games industry roles, including in Riyadh.</p>
+        <div class="contact-links">
+          <a href="mailto:khaldoonf.samra@gmail.com"><span>Email</span>khaldoonf.samra@gmail.com</a>
+          <a href="https://www.linkedin.com/in/khaldoon-samra-04673a386/" target="_blank" rel="noreferrer"><span>LinkedIn</span>Khaldoon Samra</a>
+          <a href="assets/Khaldoon_Samra_CV.pdf?v=20261209" download><span>CV</span>One-page PDF</a>
         </div>
       </section>
     </main>
 
-    <footer class="site-footer"><span>&copy; 2026 Khaldoon Samra</span><span>Evidence ledger / Portfolio</span><a href="#top">Back to top</a></footer>
+    <footer class="foot">
+      <span>&copy; 2026 Khaldoon Samra</span>
+      <span>Field manual / Edition 2026.12</span>
+      <a href="#top">Back to top &uarr;</a>
+    </footer>
+
     <script src="script.js"></script>
   </body>
 </html>
